@@ -196,6 +196,7 @@ export const ReliefRequestsView: React.FC<ReliefRequestsViewProps> = ({
               type="text"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
+              aria-label="Search relief requests by ID or item"
               placeholder="Search by Request ID, item name, or Incident ID..."
               className="w-full rounded-lg border border-slate-300 py-2 pl-9 pr-3 text-sm focus:border-blue-800 focus:outline-none"
             />
@@ -218,6 +219,7 @@ export const ReliefRequestsView: React.FC<ReliefRequestsViewProps> = ({
           <select
             value={statusFilter}
             onChange={(e) => setStatusFilter(e.target.value)}
+            aria-label="Filter by request status"
             className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-medium text-slate-700 focus:border-blue-800 focus:outline-none"
           >
             <option value="All">All Statuses</option>
@@ -232,6 +234,7 @@ export const ReliefRequestsView: React.FC<ReliefRequestsViewProps> = ({
           <select
             value={priorityFilter}
             onChange={(e) => setPriorityFilter(e.target.value)}
+            aria-label="Filter by priority"
             className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-medium text-slate-700 focus:border-blue-800 focus:outline-none"
           >
             <option value="All">All Priorities</option>
@@ -244,6 +247,7 @@ export const ReliefRequestsView: React.FC<ReliefRequestsViewProps> = ({
           <select
             value={categoryFilter}
             onChange={(e) => setCategoryFilter(e.target.value)}
+            aria-label="Filter by category"
             className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-medium text-slate-700 focus:border-blue-800 focus:outline-none"
           >
             <option value="All">All Categories</option>

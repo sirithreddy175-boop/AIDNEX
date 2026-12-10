@@ -240,6 +240,8 @@ export const SupplyNetworkView: React.FC<SupplyNetworkViewProps> = ({
 
         {allocMessage && (
           <div
+            role="status"
+            aria-live="polite"
             className={`mt-3 flex items-center gap-2 rounded-lg border px-3 py-2 text-xs ${
               allocMessage.type === 'success'
                 ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
@@ -266,6 +268,7 @@ export const SupplyNetworkView: React.FC<SupplyNetworkViewProps> = ({
                 type="text"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
+                aria-label="Search supplies by ID, name, or depot"
                 placeholder="Search by Supply ID, item name, or depot..."
                 className="w-full rounded-lg border border-slate-300 py-2 pl-9 pr-3 text-sm focus:border-blue-800 focus:outline-none"
               />
@@ -274,6 +277,7 @@ export const SupplyNetworkView: React.FC<SupplyNetworkViewProps> = ({
             <select
               value={categoryFilter}
               onChange={(e) => setCategoryFilter(e.target.value)}
+              aria-label="Filter supplies by category"
               className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-medium text-slate-700 focus:border-blue-800 focus:outline-none"
             >
               <option value="All">All Categories</option>

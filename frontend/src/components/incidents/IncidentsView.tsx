@@ -294,6 +294,7 @@ export const IncidentsView: React.FC<IncidentsViewProps> = ({
               type="text"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
+              aria-label="Search incidents by name or ID"
               placeholder="Search by incident name or ID (e.g. INC-2041)..."
               className="w-full rounded-lg border border-slate-300 py-2 pl-9 pr-3 text-sm focus:border-blue-800 focus:outline-none"
             />
@@ -316,6 +317,7 @@ export const IncidentsView: React.FC<IncidentsViewProps> = ({
           <select
             value={severityFilter}
             onChange={(e) => setSeverityFilter(e.target.value)}
+            aria-label="Filter by severity"
             className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-medium text-slate-700 focus:border-blue-800 focus:outline-none"
           >
             <option value="All">All Severities</option>
@@ -328,6 +330,7 @@ export const IncidentsView: React.FC<IncidentsViewProps> = ({
           <select
             value={typeFilter}
             onChange={(e) => setTypeFilter(e.target.value as IncidentType | 'All')}
+            aria-label="Filter by incident type"
             className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-medium text-slate-700 focus:border-blue-800 focus:outline-none"
           >
             <option value="All">All Types</option>
@@ -342,6 +345,7 @@ export const IncidentsView: React.FC<IncidentsViewProps> = ({
           <select
             value={statusFilter}
             onChange={(e) => setStatusFilter(e.target.value)}
+            aria-label="Filter by status"
             className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-medium text-slate-700 focus:border-blue-800 focus:outline-none"
           >
             <option value="All">All Statuses</option>
@@ -354,6 +358,7 @@ export const IncidentsView: React.FC<IncidentsViewProps> = ({
           <select
             value={regionFilter}
             onChange={(e) => setRegionFilter(e.target.value)}
+            aria-label="Filter by region"
             className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-medium text-slate-700 focus:border-blue-800 focus:outline-none"
           >
             <option value="All">All Regions</option>
